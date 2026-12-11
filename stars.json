@@ -1,7 +1,13 @@
 [
   {
+    "full_name": "51bodila/all-uncensored-ai",
+    "stargazers_count": 4274,
+    "open_issues_count": 38,
+    "forks_count": 419
+  },
+  {
     "full_name": "LoreanXavier/pt-pc",
-    "stargazers_count": 2624,
+    "stargazers_count": 2633,
     "open_issues_count": 0,
     "forks_count": 160
   },
@@ -13,9 +19,9 @@
   },
   {
     "full_name": "Mak5er/AirCard",
-    "stargazers_count": 7303,
-    "open_issues_count": 106,
-    "forks_count": 532
+    "stargazers_count": 7321,
+    "open_issues_count": 109,
+    "forks_count": 533
   },
   {
     "full_name": "LTGRaven/rc29-toolbox",
@@ -25,33 +31,33 @@
   },
   {
     "full_name": "shmykelsa/AAAD",
-    "stargazers_count": 3365,
-    "open_issues_count": 11,
-    "forks_count": 364
+    "stargazers_count": 3370,
+    "open_issues_count": 8,
+    "forks_count": 369
   },
   {
     "full_name": "dw2lam/openlauncher",
     "stargazers_count": 248,
-    "open_issues_count": 26,
-    "forks_count": 64
+    "open_issues_count": 27,
+    "forks_count": 66
   },
   {
     "full_name": "opensourcevillain/Bendable",
-    "stargazers_count": 92,
+    "stargazers_count": 93,
     "open_issues_count": 1,
     "forks_count": 4
   },
   {
     "full_name": "n8n-io/n8n",
-    "stargazers_count": 213464,
-    "open_issues_count": 1337,
-    "forks_count": 61780
+    "stargazers_count": 213856,
+    "open_issues_count": 1139,
+    "forks_count": 61815
   },
   {
     "full_name": "ljcoder2015/obsidian-sheet-plus",
     "stargazers_count": 451,
     "open_issues_count": 33,
-    "forks_count": 33
+    "forks_count": 34
   },
   {
     "full_name": "moosylog/moosytype",
@@ -61,15 +67,15 @@
   },
   {
     "full_name": "cygnusx-1-org/Discoverium",
-    "stargazers_count": 629,
+    "stargazers_count": 632,
     "open_issues_count": 7,
     "forks_count": 11
   },
   {
     "full_name": "cygnusx-1-org/continuum",
-    "stargazers_count": 1816,
-    "open_issues_count": 36,
-    "forks_count": 65
+    "stargazers_count": 1823,
+    "open_issues_count": 37,
+    "forks_count": 66
   },
   {
     "full_name": "brealorg/breal-morphe-patches",
@@ -79,7 +85,7 @@
   },
   {
     "full_name": "humzakh/HK-Morphe-Patches",
-    "stargazers_count": 33,
+    "stargazers_count": 34,
     "open_issues_count": 11,
     "forks_count": 2
   },
@@ -91,27 +97,27 @@
   },
   {
     "full_name": "FoundationAgents/OpenManus",
-    "stargazers_count": 59096,
+    "stargazers_count": 59104,
     "open_issues_count": 450,
-    "forks_count": 10244
+    "forks_count": 10241
   },
   {
     "full_name": "presenton/presenton",
-    "stargazers_count": 12204,
-    "open_issues_count": 34,
-    "forks_count": 1838
+    "stargazers_count": 12258,
+    "open_issues_count": 32,
+    "forks_count": 1849
   },
   {
     "full_name": "soirihiroka/shrimply",
-    "stargazers_count": 1231,
+    "stargazers_count": 1230,
     "open_issues_count": 7,
-    "forks_count": 67
+    "forks_count": 66
   },
   {
     "full_name": "TecharoHQ/anubis",
-    "stargazers_count": 24699,
-    "open_issues_count": 429,
-    "forks_count": 856
+    "stargazers_count": 24773,
+    "open_issues_count": 427,
+    "forks_count": 858
   },
   {
     "full_name": "hitarth-gg/zenshin",
@@ -121,13 +127,13 @@
   },
   {
     "full_name": "henrypp/simplewall",
-    "stargazers_count": 9445,
+    "stargazers_count": 9467,
     "open_issues_count": 132,
-    "forks_count": 682
+    "forks_count": 683
   },
   {
     "full_name": "MrGlockenspiel/activate-linux",
-    "stargazers_count": 6057,
+    "stargazers_count": 6056,
     "open_issues_count": 40,
     "forks_count": 122
   },
@@ -139,44 +145,38 @@
   },
   {
     "full_name": "makerspet/oomwoo",
-    "stargazers_count": 13348,
-    "open_issues_count": 6,
-    "forks_count": 838
+    "stargazers_count": 13362,
+    "open_issues_count": 7,
+    "forks_count": 839
   },
   {
     "full_name": "b-nnett/goose",
-    "stargazers_count": 2713,
+    "stargazers_count": 2715,
     "open_issues_count": 35,
-    "forks_count": 753
+    "forks_count": 754
   },
   {
     "full_name": "ryanbr/noop",
-    "stargazers_count": 2450,
+    "stargazers_count": 2819,
     "open_issues_count": 615,
-    "forks_count": 673
+    "forks_count": 703
   },
   {
     "full_name": "NaviVani-dev/Swiff",
-    "stargazers_count": 338,
+    "stargazers_count": 343,
     "open_issues_count": 35,
     "forks_count": 6
   },
   {
     "full_name": "sharpemu/sharpemu",
-    "stargazers_count": 6756,
-    "open_issues_count": 200,
-    "forks_count": 614
+    "stargazers_count": 6763,
+    "open_issues_count": 166,
+    "forks_count": 612
   },
   {
     "full_name": "caamer20/Telegram-Drive",
-    "stargazers_count": 5944,
+    "stargazers_count": 6001,
     "open_issues_count": 1,
-    "forks_count": 894
-  },
-  {
-    "full_name": "danielgatis/rembg",
-    "stargazers_count": 26040,
-    "open_issues_count": 2,
-    "forks_count": 2561
+    "forks_count": 895
   }
 ]
